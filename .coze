@@ -1,0 +1,6 @@
+[skill]
+  skill_package = "image-prompt-reverse.skill"
+  name = "image-prompt-reverse"
+  description = "图片prompt反推技能。当用户上传图片并说反推prompt、生成prompt、提取prompt或类似请求时使用。该技能会详细分析图片的所有视觉元素，生成一个完整的复现prompt，并基于相同风格、服装和氛围，提供10个不同构图、视角和姿势的候选prompt变体。"
+  project_name = "图片Prompt反推"
+  project_description = "图片Prompt反推与创意变体生成"
